@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ininama — ininama.evv.me</title>
+<meta name="description" content="ininama: bug bounty, testnet, free mint, dan agent garapan.">
+<style>
+  :root{color-scheme:dark;--bg:#0b0f14;--card:#121a23;--line:#22303f;--txt:#e8eef4;--mut:#93a5b5;--acc:#ffb020}
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 50% -10%,#1b2a3a,var(--bg));color:var(--txt);min-height:100vh;display:grid;place-items:center;padding:24px}
+  main{width:min(560px,100%)}
+  .badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--mut);font-size:13px}
+  h1{font-size:52px;margin:18px 0 6px;letter-spacing:-.03em} h1 span{color:var(--acc)}
+  p{color:var(--mut);line-height:1.6;margin:0 0 22px}
+  a.card{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:10px 0;color:var(--txt);text-decoration:none}
+  a.card:hover{border-color:var(--acc)} a.card small{display:block;color:var(--mut);margin-top:3px}
+  .wallet{word-break:break-all;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:var(--mut);background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:16px 18px;margin-top:18px}
+  button{margin-top:10px;background:var(--acc);border:0;border-radius:10px;padding:9px 14px;font-weight:700;cursor:pointer}
+  footer{color:var(--mut);font-size:13px;margin-top:22px;text-align:center}
+</style>
+</head>
+<body>
+<main>
+  <span class="badge">ininama.evv.me · est. 2026 · berlaku s.d. 2126</span>
+  <h1>ini<span>nama</span></h1>
+  <p>Bug bounty, testnet, free mint, dan agent garapan. Satu alamat permanen buat semua form, bio, dan referral — nggak ganti-ganti lagi.</p>
+
+  <a class="card" href="https://x.com/IniNama88"><span>X — @IniNama88<small>post garapan &amp; update</small></span><span>↗</span></a>
+  <a class="card" href="https://github.com/IniNama-R"><span>GitHub — IniNama-R<small>repo, audit, portfolio</small></span><span>↗</span></a>
+  <a class="card" href="https://github.com/IniNama-R/oneshot-repo-audit"><span>One-Shot Repo Audit<small>54 file, 103.873 token, satu call</small></span><span>↗</span></a>
+
+  <div class="wallet">
+    Wallet (EVM)<br>
+    <span id="w">0x238a46ffd22be95dddcc51ec23faa0774ac85718</span><br>
+    <button onclick="navigator.clipboard.writeText(document.getElementById('w').textContent);this.textContent='Kecopy ✓'">Copy wallet</button>
+  </div>
+
+  <footer>ininama.evv.me — domain 100 tahun, identitas selamanya.</footer>
+</main>
+</body>
+</html>
